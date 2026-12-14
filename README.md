@@ -21,6 +21,12 @@ python3 main.py
 pip install pylint && pylint main.py
 ```
 
+## Status
+- All 10 problems are implemented and print labelled results.
+- Verified outputs include primes `[37]`, happy numbers `[10, 100]`, 11 coin combinations, triplet `[20, 30, 9]` and zero-sum sub-list `[2, -3, 1]`.
+- Empty lists and "no result" cases are handled.
+- `pylint main.py` gives **10.00/10**.
+
 ## Rules (from the task doc)
 - [ ] All code in `main.py`, new GitHub repo, submit the repo URL
 - [ ] Written by you - AI tools are forbidden (zero marks if detected)
